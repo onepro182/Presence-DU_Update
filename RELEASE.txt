@@ -1,0 +1,13 @@
+PRESENCE — dépôt de mises à jour
+
+Le fichier à joindre à la release (asset) est :
+    Presence-Desktop-Windows.zip   (106 Mo)
+
+Comment publier la release sur GitHub :
+1. Ouvrir https://github.com/onepro182/Presence-DU_Update/releases/new
+2. Tag : v1.4.0   ·   Titre : Présence 1.4.0
+3. Glisser Presence-Desktop-Windows.zip dans « Attach binaries »
+4. Publier.
+
+Le lien de téléchargement direct devient :
+https://github.com/onepro182/Presence-DU_Update/releases/latest
