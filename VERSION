@@ -2,7 +2,7 @@
   "version": "1.5.18",
   "date": "2026-12-26",
   "file": "Presence-Desktop-Windows.zip",
-  "size": 111720528,
-  "sha256": "1716e500fda136600e1eacaf9f4191376fd7c097c607c1cbdc71e8960991855b",
-  "notes": "Code d'acces unique en direct dans Seance (compte a rebours 30 s, QR, ECG), reglages de l'ecran regroupes dans Seance, Formations reparees, ligne de pause nettoyee, heure au format 24 h, champs pleine largeur sur telephone, et le pave du code accepte enfin le clavier (chiffres, Retour arriere, Entree)."
+  "size": 111761163,
+  "sha256": "c797e93dd6f3f30bad633a9e3142a1f8376bdad9be105c63f414e99f2cbd4d2b",
+  "notes": "Code d'acces unique en direct dans Seance (compte a rebours 30 s, QR, ECG), reglages de l'ecran regroupes dans Seance, Formations reparees, ligne de pause nettoyee, heure au format 24 h, champs pleine largeur sur telephone, pave du code qui accepte le clavier (chiffres, Retour arriere, Entree) et logo de l'etablissement toujours affiche."
 }
