@@ -1,1 +1,1 @@
-{"version": "1.5.14", "date": "2026-12-26", "file": "Presence-Desktop-Windows.zip", "notes": "Bandeau hors ligne en pied de page fixe, toujours visible. Onglets de seance alignes sur le menu lateral (surface du panneau, relief par les ombres, onglet choisi en creux avec texte vert)."}
+{"version": "1.5.15", "date": "2026-12-26", "file": "Presence-Desktop-Windows.zip", "notes": "Details du seminaire par seance, modifiable dans Modifier la formation (un theme par ligne), affiche sur la page de seance. Pre-rempli pour les cinq seances du programme et envoye au grand ecran."}
