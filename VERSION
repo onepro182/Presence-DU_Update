@@ -1,8 +1,9 @@
 {
-  "version": "1.5.22",
+  "version": "1.5.23",
   "date": "2026-12-26",
   "file": "Presence-Desktop-Windows.zip",
-  "size": 111763067,
-  "sha256": "847b60019c14267e86f08d0ec1ccd36d9133e44c1162d857453fdbba4a63dfbe",
-  "notes": "Bouton « Ouvrir l'ecran de presentation » deplace en haut de la page Seance (retire de Reglages de l'ecran). Installation sans ecriture de resources/app.asar. Carte pause en double retiree, accents des gros titres, annonces defilantes a 44 px/s."
+  "size": 111764035,
+  "sha256": "e330eff68079fc13e659c3051e31a4f8b6978c8fe3cc0d8d61bfef1ba952fd62",
+  "install": "manuel_une_fois",
+  "notes": "A poser une fois a la main (zip complet) : le programme de mise a jour de 1.5.19 ne peut pas installer son propre correctif. Ensuite les mises a jour passent par l'application. Contenu : installation sans ecriture de resources/app.asar, bouton ecran de presentation en haut de Seance et ouverture sur l'ecran secondaire en plein ecran, carte pause en double retiree, boutons de sauvegarde cote a cote, accents des gros titres, annonces a 44 px/s."
 }
