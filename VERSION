@@ -1,1 +1,6 @@
-{"version": "1.5.16", "date": "2026-12-26", "file": "Presence-Desktop-Windows.zip", "notes": "Mise a jour fiabilisee : controle de la taille, de l en-tete zip et de l empreinte SHA-256 avant installation, messages d echec precis, progression et bouton Annuler. Details du seminaire par seance inclus."}
+{
+  "version": "1.5.17",
+  "date": "2026-12-26",
+  "file": "Presence-Desktop-Windows.zip",
+  "notes": "Pause : duree manuelle. Le choix 15 / 20 / 30 min reste, et « Manuel » ouvre un champ libre de 1 a 480 minutes. La valeur manuelle se comporte comme un prereglage partout : ecran d'entree, compte a rebours, « existe », pause immediate. Une valeur vide ou hors 1-480 est refusee avec un message, jamais remplacee en silence."
+}
