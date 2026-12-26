@@ -1,6 +1,8 @@
 {
-  "version": "1.5.17",
+  "version": "1.5.18",
   "date": "2026-12-26",
   "file": "Presence-Desktop-Windows.zip",
-  "notes": "Pause : duree manuelle. Le choix 15 / 20 / 30 min reste, et « Manuel » ouvre un champ libre de 1 a 480 minutes. La valeur manuelle se comporte comme un prereglage partout : ecran d'entree, compte a rebours, « existe », pause immediate. Une valeur vide ou hors 1-480 est refusee avec un message, jamais remplacee en silence."
+  "size": 111221376,
+  "sha256": "a51dfddd3738dd153690c323bb4c705b890099b24f06111c02e8c8bab18b5945",
+  "notes": "Mise a jour fiabilisee : le paquet est verifie (taille + SHA-256 + structure du zip) avant toute installation, le telechargement reprend ou il s'est arrete au lieu de repartir de zero, et une installation qui echoue restaure l'ancienne version au lieu de laisser l'application cassee. Onglet Seance : le code d'entree en direct (celui de l'ecran d'entree, qui change toutes les 30 s) s'affiche en grand avec un compte a rebours, et le code local de chaque demi-journee est etiquete « page locale uniquement »."
 }
