@@ -1,8 +1,8 @@
 {
-  "version": "1.5.21",
+  "version": "1.5.22",
   "date": "2026-12-26",
   "file": "Presence-Desktop-Windows.zip",
-  "size": 111763121,
-  "sha256": "953309f5a4c50739a32ad5ced12f50cfe9bcf97ef573d2128b0715049970341e",
-  "notes": "Le paquet n'ecrit plus resources/app.asar (Electron refuse d'ecrire un chemin .asar : « invalid package »). La coquille deja installee est conservee, seuls app/ et server.mjs sont remplaces. Plus : carte pause en double retiree de l'onglet Seance."
+  "size": 111763067,
+  "sha256": "847b60019c14267e86f08d0ec1ccd36d9133e44c1162d857453fdbba4a63dfbe",
+  "notes": "Bouton « Ouvrir l'ecran de presentation » deplace en haut de la page Seance (retire de Reglages de l'ecran). Installation sans ecriture de resources/app.asar. Carte pause en double retiree, accents des gros titres, annonces defilantes a 44 px/s."
 }
