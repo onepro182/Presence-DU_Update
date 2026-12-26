@@ -2,7 +2,7 @@
   "version": "1.5.19",
   "date": "2026-12-26",
   "file": "Presence-Desktop-Windows.zip",
-  "size": 111762489,
-  "sha256": "58900d13a62d6067d91a854777e78475f498df085020b91a9c5dde5d974eb1da",
-  "notes": "Accents des gros titres dessines au-dessus de la lettre (bandeau et ecran de pause), tiret cadratin entre les annees, 2e Promotion en exposant, et la version installee affichee dans Reglages relue sur le disque pour rester identique a la ligne d'etat sans redemarrage."
+  "size": 111762706,
+  "sha256": "9325d460bb4a30e5b8141172aadc74657f0b9e1ea8222c85248324639e3cbb84",
+  "notes": "Accents des gros titres dessines au-dessus de la lettre (bandeau et ecran de pause), tiret cadratin entre les annees, 2e Promotion en exposant, version installee relue sur le disque dans Reglages, et annonces defilantes ralenties (44 px/s) avec une vraie separation entre elles."
 }
